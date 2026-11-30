@@ -28,7 +28,7 @@ clinicians at University College Hospital (UCH), Ibadan.
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Triage inputs<br/>6 vital signs, chief complaint,<br/>level of response (AVPU),<br/>mobility, injury"] --> B["XGBoost, 400 trees<br/>+ Platt calibration"]
     B -- "concern score =<br/>P(Immediate) + P(Very Urgent)" --> C["Mamdani fuzzy layer<br/>54 rules, 10 inputs"]
     A --> C
