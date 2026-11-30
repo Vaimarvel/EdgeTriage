@@ -1,0 +1,59 @@
+# ---------------------------------------------------------------------------------------------------------------------
+# NEVER COMMIT real data or anything derived from it. The PhysioNet licence forbids sharing MIMIC data, and PhysioNet
+# treats models trained on MIMIC as sensitive (share them only on PhysioNet). See docs/data_access.md.
+# ---------------------------------------------------------------------------------------------------------------------
+data/*
+outputs/
+*.csv
+*.csv.gz
+*.parquet
+*.feather
+*.pkl
+*.joblib
+*.npz
+*.h5
+xgb_*.json
+ml_params*.json
+golden_tests*.json
+frozen1_bundle*.zip
+# clinicians' ratings and answers belong to the raters
+ratings*.csv
+*resident*.csv
+
+# Android build output (an APK built with a private model contains that model)
+.buildozer/
+bin/
+*.apk
+*.aab
+# copies staged into app/ by scripts/prepare_app.py
+app/ml_core.py
+app/fuzzy_engine.py
+app/pipeline.py
+app/fuzzy_params.json
+app/ml_params.json
+app/golden_tests.json
+
+# Python, notebooks, editors, secrets
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Allowed exceptions: synthetic sample, researcher-written scenario inputs, demo model and its golden file
+# ---------------------------------------------------------------------------------------------------------------------
+!data/README.md
+!data/synthetic/
+!data/synthetic/*.csv.gz
+!data/scenarios/
+!data/scenarios/*.csv
+!models/demo/ml_params.json
+!tests/golden_tests_demo.json

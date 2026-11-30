@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite the thesis below."
+title: "EdgeTriage: offline hybrid machine-learning and fuzzy-logic triage decision support for Android"
+type: software
+authors:
+  - family-names: Adeoye
+    given-names: Okhaioisevai Ayobami
+keywords: [triage, emergency department, XGBoost, fuzzy logic, edge AI, Android, MIMIC-IV-ED]
+preferred-citation:
+  type: thesis
+  thesis-type: "B.Sc. project"
+  title: "Development of an Offline Edge-Based Triage Decision Support System for Emergency Departments Using Hybrid Fuzzy Logic and Machine Learning"
+  authors:
+    - family-names: Adeoye
+      given-names: Okhaioisevai Ayobami
+  department: "Department of Industrial and Production Engineering"
+  institution:
+    name: "University of Ibadan"
+  year: 2026

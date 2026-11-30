@@ -1,0 +1,10 @@
+# Training pipeline, tests and walkthrough. The on-device engine (engine/) needs only numpy.
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+xgboost>=2.0
+imbalanced-learn>=0.12
+matplotlib>=3.7
+pytest>=7.0
+# Optional: lets tests/test_fuzzy_engine.py compare the NumPy engine with scikit-fuzzy (the test is skipped without it)
+scikit-fuzzy>=0.4.2

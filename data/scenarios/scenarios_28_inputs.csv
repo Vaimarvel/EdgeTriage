@@ -1,0 +1,29 @@
+id,complaint,avpu,mobility,trauma,resprate,heartrate,sbp,dbp,temperature_c,o2sat,cc_cat,flag,danger_sign
+1,Medication refill,4,0,0,16,72,118,76,36.6,99,0,,0
+2,Road traffic collision with abdominal injury,3,2,1,30,140,66,40,36.2,92,5,,0
+3,Fever,4,0,0,20,104,122,78,39.1,97,10,,0
+4,Shortness of breath,4,0,0,27,118,134,82,37.2,91,1,,0
+5,Weakness of the right arm and leg,4,1,0,18,82,138,84,36.7,98,3,,0
+6,Suspected overdose,1,2,0,9,56,98,60,36.0,89,0,,0
+7,Headache,4,0,0,18,78,168,98,36.8,98,3,headache,0
+8,Reduced responsiveness,2,2,0,18,96,126,78,37.0,95,3,,0
+9,Follow-up review,4,0,0,14,68,114,72,36.5,98,0,,0
+10,Chest pain and palpitations,4,1,0,26,172,94,58,37.0,93,2,chest_pain,0
+11,Laceration to the hand,4,0,1,16,82,126,80,36.7,99,5,,0
+12,Headache,3,1,0,20,90,196,112,36.8,97,3,headache,0
+13,Chest pain,4,0,0,16,78,118,76,36.7,99,2,chest_pain,0
+14,Fall from a height with leg injury,4,1,1,22,112,112,70,36.6,95,5,,0
+15,Difficulty breathing,4,1,0,34,126,148,92,37.9,82,1,,0
+16,"Shivering, feeling cold",4,1,0,18,74,112,70,34.2,97,0,,0
+17,Antenatal review,4,0,0,18,84,118,74,36.8,99,6,,0
+18,Abdominal pain,4,1,0,24,116,104,64,37.9,96,4,abdominal_pain,0
+19,Burns,3,2,1,32,134,88,52,36.8,90,5,,0
+20,Headache in pregnancy,4,0,0,18,92,164,108,36.9,98,6,headache,0
+21,Cough and fever,4,1,0,25,108,118,72,38.9,90,1,,0
+22,Thoughts of self-harm,4,0,0,18,88,124,80,36.8,99,8,,0
+23,Headache,2,2,0,20,88,214,128,36.9,96,3,headache,0
+24,Flank pain,4,1,0,19,98,138,86,37.6,98,7,,0
+25,Blood pressure check,4,0,0,16,76,146,92,36.7,98,2,,0
+26,Vomiting,4,1,0,22,122,88,54,37.1,97,4,,0
+27,Fast breathing,3,2,0,31,124,92,54,37.6,95,1,,0
+28,Back pain,4,0,0,16,76,130,82,36.8,99,9,,0
